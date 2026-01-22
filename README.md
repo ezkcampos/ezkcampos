@@ -28,7 +28,7 @@ Profissional de Dados e IA, com foco em Python, plataformas de big data (Databri
   - Uso de AWS e Snowflake para iniciativas de Machine Learning.  
   - Rotinas com R e Docker para sites e aplicativos.
 
-> Se quiser, incluo números específicos (ex.: reduções de tempo em %, ganhos de acurácia, volumes processados, custos otimizados). Basta me passar as métricas do PDF para tornar esta seç��o mais objetiva.
+
 
 ---
 
@@ -43,7 +43,6 @@ Profissional de Dados e IA, com foco em Python, plataformas de big data (Databri
 - [AWS_Rekognition](https://github.com/ezkcampos/AWS_Rekognition)  
   Estudos e notebooks de visão computacional com AWS Rekognition: detecção/rotulagem de imagens e fluxos de teste.
 
-> Além do que está público, também trabalho com stacks complementares usadas em projetos privados (sem citar nomes/repositórios).
 
 ---
 
@@ -69,17 +68,12 @@ Profissional de Dados e IA, com foco em Python, plataformas de big data (Databri
 ## 📊 Estatísticas do GitHub
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=ezkcampos&theme=transparent)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ezkcampos&layout=compact&theme=transparent)
 
 ---
 
 ## 📫 Onde me encontrar
 
-- LinkedIn: [linkedin.com/in/SEU-USUARIO](https://linkedin.com/in/SEU-USUARIO) <!-- substitua pelo link exato -->
-- E-mail (opcional): seu-email@exemplo.com
+- LinkedIn: https://www.linkedin.com/in/ezkcampos/ 
+- E-mail: camposezek@gmail.com
 
 ---
-
-## 📌 Como publicar este README no perfil
-
-Crie (ou atualize) o repositório `ezkcampos/ezkcampos` e adicione este `README.md` na raiz. O conteúdo será exibido automaticamente no topo do seu perfil do GitHub.
